@@ -1,0 +1,947 @@
+[
+  {
+    "name": "Dispensers",
+    "items": [
+      {
+        "n": "Liquid Soap Dispenser",
+        "s": "1000ml · 24 pcs",
+        "p": "Ask for price",
+        "id": 1,
+        "i": "p1"
+      },
+      {
+        "n": "Soap Dispenser Regular",
+        "s": "500ml · 20 pcs",
+        "p": "Ask for price",
+        "id": 2,
+        "i": "p2"
+      },
+      {
+        "n": "Soap Dispenser Marble",
+        "s": "500ml · 20 pcs",
+        "p": "Ask for price",
+        "id": 3,
+        "i": "p3"
+      },
+      {
+        "n": "Pop Up Dispenser Bamboo",
+        "s": "BT25 · 100 pcs",
+        "p": "Ask for price",
+        "id": 4,
+        "i": "p4"
+      },
+      {
+        "n": "Pop Up Dispenser, Wooden Top White",
+        "s": "60 pcs",
+        "p": "Ask for price",
+        "id": 5,
+        "i": "p5"
+      },
+      {
+        "n": "Pop Up Dispenser",
+        "s": "90 pcs",
+        "p": "Ask for price",
+        "id": 6,
+        "i": "p6"
+      }
+    ],
+    "id": "dispensers",
+    "icon": "disp"
+  },
+  {
+    "name": "Cleaning Liquids & Fresheners",
+    "items": [
+      {
+        "n": "Rapid Fresh Phynile",
+        "s": "Black / White / Pink · 1 ltr · 15 pcs per carton",
+        "p": "Ask for price",
+        "id": 7,
+        "i": "p7"
+      },
+      {
+        "n": "Dishwash Liquid",
+        "s": "1 ltr · 15 pcs, or 500 ml · 30 pcs per carton",
+        "p": "Ask for price",
+        "id": 8,
+        "i": "p8"
+      },
+      {
+        "n": "Glass Cleaner",
+        "s": "500 ml · 30 pcs per carton",
+        "p": "Ask for price",
+        "id": 9,
+        "i": "p9"
+      },
+      {
+        "n": "Toilet Cleaner",
+        "s": "1 ltr · 15 pcs, or 500 ml · 30 pcs per carton",
+        "p": "Ask for price",
+        "id": 10,
+        "i": "p10"
+      },
+      {
+        "n": "Fabric Wash Detergent",
+        "s": "15 pcs",
+        "p": "Ask for price",
+        "id": 11,
+        "i": "p11"
+      },
+      {
+        "n": "Pitambari",
+        "s": "72 pkt per carton",
+        "p": "Ask for price",
+        "id": 12,
+        "i": "p12"
+      },
+      {
+        "n": "Toilet Freshner",
+        "s": "240 pcs · Rs 55 × 4",
+        "p": "Ask for price",
+        "id": 13,
+        "i": "p13"
+      },
+      {
+        "n": "ATM Freshner",
+        "s": "96 pcs per carton",
+        "p": "Ask for price",
+        "id": 14,
+        "i": "p14"
+      },
+      {
+        "n": "Urinal Cubes",
+        "s": "36 pkt",
+        "p": "Ask for price",
+        "id": 15,
+        "i": "p15"
+      },
+      {
+        "n": "Urinal Gel",
+        "s": "100 pcs",
+        "p": "Ask for price",
+        "id": 16,
+        "i": "p16"
+      },
+      {
+        "n": "Washing Machine Tablet",
+        "s": "FM083 · 96 pcs per carton",
+        "p": "Ask for price",
+        "id": 17,
+        "i": "p17"
+      },
+      {
+        "n": "Excel+ Hand Wash",
+        "s": "5 litres",
+        "p": "Ask for price",
+        "id": 18,
+        "i": "p18"
+      },
+      {
+        "n": "Excel+ Toilet Cleaner",
+        "s": "5 litres",
+        "p": "Ask for price",
+        "id": 19,
+        "i": "p19"
+      },
+      {
+        "n": "Excel+ Floor Cleaner",
+        "s": "5 litres",
+        "p": "Ask for price",
+        "id": 20,
+        "i": "p20"
+      },
+      {
+        "n": "Excel+ Glass Cleaner",
+        "s": "5 litres",
+        "p": "Ask for price",
+        "id": 21,
+        "i": "p21"
+      }
+    ],
+    "id": "cleaning-liquids-fresheners",
+    "icon": "clean"
+  },
+  {
+    "name": "Sponges, Scrubbers & Cloths",
+    "items": [
+      {
+        "n": "Sponge Pad",
+        "s": "3 pcs · 150 pkt per carton",
+        "p": "Ask for price",
+        "id": 22,
+        "i": "p22"
+      },
+      {
+        "n": "Colour Scrubber",
+        "s": "4 pcs · 150 pkt per carton",
+        "p": "Ask for price",
+        "id": 23,
+        "i": "p23"
+      },
+      {
+        "n": "Green Pad Bio",
+        "s": "120 pkts",
+        "p": "Ask for price",
+        "id": 24,
+        "i": "p24"
+      },
+      {
+        "n": "Magic Steel Sponge",
+        "s": "4 × 180 pkts",
+        "p": "Ask for price",
+        "id": 25,
+        "i": "p25"
+      },
+      {
+        "n": "Magic Steel Sponge, Patta Wala",
+        "s": "Calender · 50 pkt",
+        "p": "Ask for price",
+        "id": 26,
+        "i": "p26"
+      },
+      {
+        "n": "Foam Jali",
+        "s": "per pkt",
+        "p": "Ask for price",
+        "id": 27,
+        "i": "p27"
+      },
+      {
+        "n": "Cellulose Sponge, Dry",
+        "s": "Magic Towel MF055 · 500 pkt",
+        "p": "Ask for price",
+        "id": 28,
+        "i": "p28"
+      },
+      {
+        "n": "Cellulose Sponge, Wet",
+        "s": "Magic Towel MF054 · 300 pkt",
+        "p": "Ask for price",
+        "id": 29,
+        "i": "p29"
+      },
+      {
+        "n": "Micro Fiber Cloth, Pack of 3",
+        "s": "Bio · 130 pkt",
+        "p": "Ask for price",
+        "id": 30,
+        "i": "p30"
+      },
+      {
+        "n": "Micro Fiber Cloth, Single",
+        "s": "per piece",
+        "p": "Ask for price",
+        "id": 31,
+        "i": "p31"
+      },
+      {
+        "n": "Strip Rumal",
+        "s": "",
+        "p": "Ask for price",
+        "id": 32,
+        "i": "p32"
+      },
+      {
+        "n": "Yellow Rumal",
+        "s": "240 doz",
+        "p": "Ask for price",
+        "id": 33,
+        "i": "p33"
+      },
+      {
+        "n": "Floor Duster",
+        "s": "L 96 doz · XL 72 doz · XXL 64 doz · XXXL 56 doz",
+        "p": "Ask for price",
+        "id": 34,
+        "i": "p34"
+      }
+    ],
+    "id": "sponges-scrubbers-cloths",
+    "icon": "sponge"
+  },
+  {
+    "name": "Brooms, Mops & Wipers",
+    "items": [
+      {
+        "n": "Flora Broom",
+        "s": "25 pcs",
+        "p": "Ask for price",
+        "id": 35,
+        "i": "p35"
+      },
+      {
+        "n": "Hilife Broom",
+        "s": "40 pcs",
+        "p": "Ask for price",
+        "id": 36,
+        "i": "p36"
+      },
+      {
+        "n": "Hello Mop",
+        "s": "50 pcs",
+        "p": "Ask for price",
+        "id": 37,
+        "i": "p37"
+      },
+      {
+        "n": "Rider Mini Wiper",
+        "s": "60 pcs",
+        "p": "Ask for price",
+        "id": 38,
+        "i": "p38"
+      },
+      {
+        "n": "Glass Wiper BRW",
+        "s": "144 pcs",
+        "p": "Ask for price",
+        "id": 39,
+        "i": "p39"
+      },
+      {
+        "n": "Hand Brush Double",
+        "s": "Heavy BS2502 · 50 pcs",
+        "p": "Ask for price",
+        "id": 40,
+        "i": "p40"
+      },
+      {
+        "n": "Innova Wiper",
+        "s": "30 pcs",
+        "p": "Ask for price",
+        "id": 41,
+        "i": "p41"
+      },
+      {
+        "n": "Iron Brush",
+        "s": "24 pcs",
+        "p": "Ask for price",
+        "id": 42,
+        "i": "p42"
+      },
+      {
+        "n": "Jumbo Steel Round Mop",
+        "s": "40 pcs",
+        "p": "Ask for price",
+        "id": 43,
+        "i": "p43"
+      },
+      {
+        "n": "Pressing Mop",
+        "s": "50 pcs",
+        "p": "Ask for price",
+        "id": 44,
+        "i": "p44"
+      },
+      {
+        "n": "10\" T-Mop with Wooden Stick",
+        "s": "50 pcs per carton",
+        "p": "Ask for price",
+        "id": 45,
+        "i": "p45"
+      },
+      {
+        "n": "10\" Steel T-Mop with Steel Stick",
+        "s": "50 pcs per carton",
+        "p": "Ask for price",
+        "id": 46,
+        "i": "p46"
+      },
+      {
+        "n": "Namaste Mop",
+        "s": "NM1100 · 50 pcs per carton",
+        "p": "Ask for price",
+        "id": 47,
+        "i": "p47"
+      },
+      {
+        "n": "Silicon Mop",
+        "s": "NM1101 · 50 pcs per carton",
+        "p": "Ask for price",
+        "id": 48,
+        "i": "p48"
+      },
+      {
+        "n": "Metro Wiper",
+        "s": "120 pcs",
+        "p": "Ask for price",
+        "id": 49,
+        "i": "p49"
+      },
+      {
+        "n": "Nano Wiper",
+        "s": "80 pcs",
+        "p": "Ask for price",
+        "id": 50,
+        "i": "p50"
+      },
+      {
+        "n": "Easy Mop BRW",
+        "s": "25 pcs",
+        "p": "Ask for price",
+        "id": 51,
+        "i": "p51"
+      },
+      {
+        "n": "Dry Mop 24\" Heavy",
+        "s": "25 pcs per carton",
+        "p": "Ask for price",
+        "id": 52,
+        "i": "p52"
+      }
+    ],
+    "id": "brooms-mops-wipers",
+    "icon": "broom"
+  },
+  {
+    "name": "Household & Utility",
+    "items": [
+      {
+        "n": "Rubber Gloves",
+        "s": "110 gm · 200 pair",
+        "p": "Ask for price",
+        "id": 53,
+        "i": "p53"
+      },
+      {
+        "n": "BC Dishwash Gloves, Long",
+        "s": "MFT1118 · 200 pair",
+        "p": "Ask for price",
+        "id": 54,
+        "i": "p54"
+      },
+      {
+        "n": "Rubber Half Inch",
+        "s": "30 kg",
+        "p": "Ask for price",
+        "id": 55,
+        "i": "p55"
+      },
+      {
+        "n": "Tape",
+        "s": "250 gm × 72 pcs / 700 gm × 32 pcs",
+        "p": "Ask for price",
+        "id": 56,
+        "i": "p56"
+      },
+      {
+        "n": "Puncho Raincoat",
+        "s": "300 pcs",
+        "p": "Ask for price",
+        "id": 57,
+        "i": "p57"
+      },
+      {
+        "n": "Bike Dori",
+        "s": "400 pcs",
+        "p": "Ask for price",
+        "id": 58,
+        "i": "p58"
+      }
+    ],
+    "id": "household-utility",
+    "icon": "house"
+  },
+  {
+    "name": "Bath & Personal Hygiene",
+    "items": [
+      {
+        "n": "Bath Ball Bio",
+        "s": "180 pcs per carton",
+        "p": "Ask for price",
+        "id": 59,
+        "i": "p59"
+      },
+      {
+        "n": "Bath Belt Bio",
+        "s": "240 pcs per carton",
+        "p": "Ask for price",
+        "id": 60,
+        "i": "p60"
+      },
+      {
+        "n": "Bath Brush Double Color",
+        "s": "Crystal handle",
+        "p": "Ask for price",
+        "id": 61,
+        "i": "p61"
+      },
+      {
+        "n": "Bath Brush PP",
+        "s": "Curve stick · 100 pcs per carton",
+        "p": "Ask for price",
+        "id": 62,
+        "i": "p62"
+      },
+      {
+        "n": "Sauna Body Scruber",
+        "s": "BS2507 · 3000 pcs",
+        "p": "Ask for price",
+        "id": 63,
+        "i": "p63"
+      },
+      {
+        "n": "Toothbrush",
+        "s": "TB998 · 288 pcs",
+        "p": "Ask for price",
+        "id": 64,
+        "i": "p64"
+      },
+      {
+        "n": "Toothbrush",
+        "s": "TB999 · 576 pkt",
+        "p": "Ask for price",
+        "id": 65,
+        "i": "p65"
+      },
+      {
+        "n": "Toothpick C",
+        "s": "420 pcs",
+        "p": "Ask for price",
+        "id": 66,
+        "i": "p66"
+      },
+      {
+        "n": "Toothpick Big",
+        "s": "240 pcs",
+        "p": "Ask for price",
+        "id": 67,
+        "i": "p67"
+      },
+      {
+        "n": "Toothpick Panda",
+        "s": "200 pkt",
+        "p": "Ask for price",
+        "id": 68,
+        "i": "p68"
+      },
+      {
+        "n": "Bio Cotton Buds Fancy",
+        "s": "100 pcs (TP002) × 240 pcs",
+        "p": "Ask for price",
+        "id": 69,
+        "i": "p69"
+      },
+      {
+        "n": "Bio Cotton Buds Fancy",
+        "s": "200 pcs (M419) × 240 pcs",
+        "p": "Ask for price",
+        "id": 70,
+        "i": "p70"
+      },
+      {
+        "n": "Cotton Buds Brown Box",
+        "s": "100 pcs (TP006) × 240 pcs",
+        "p": "Ask for price",
+        "id": 71,
+        "i": "p71"
+      }
+    ],
+    "id": "bath-personal-hygiene",
+    "icon": "bath"
+  },
+  {
+    "name": "Kitchen & Food Packaging",
+    "items": [
+      {
+        "n": "8 MM Paper Straw",
+        "s": "100 pcs",
+        "p": "Ask for price",
+        "id": 72,
+        "i": "p72"
+      },
+      {
+        "n": "Magic Straw Chinese",
+        "s": "100 pkts",
+        "p": "Ask for price",
+        "id": 73,
+        "i": "p73"
+      },
+      {
+        "n": "Smoothie Straw",
+        "s": "100 pkt",
+        "p": "Ask for price",
+        "id": 74,
+        "i": "p74"
+      },
+      {
+        "n": "Brio Cheers Glass",
+        "s": "350 ml × 2000 pcs",
+        "p": "Ask for price",
+        "id": 75,
+        "i": "p75"
+      },
+      {
+        "n": "Buffa Cap, Blue / White",
+        "s": "80 pkt",
+        "p": "Ask for price",
+        "id": 76,
+        "i": "p76"
+      },
+      {
+        "n": "Paper Glass Premium",
+        "s": "150 ml × 5500 pcs",
+        "p": "Ask for price",
+        "id": 77,
+        "i": "p77"
+      },
+      {
+        "n": "Paper Glass Single Wall",
+        "s": "250 ml × 2000 pcs",
+        "p": "Ask for price",
+        "id": 78,
+        "i": "p78"
+      },
+      {
+        "n": "Paper Glass Diamond",
+        "s": "330 ml × 2500 pcs",
+        "p": "Ask for price",
+        "id": 79,
+        "i": "p79"
+      },
+      {
+        "n": "Paper Glass Ripple",
+        "s": "250 ml × 1000 pcs",
+        "p": "Ask for price",
+        "id": 80,
+        "i": "p80"
+      },
+      {
+        "n": "Paper Glass Double Wall",
+        "s": "250 ml × 1000 pcs",
+        "p": "Ask for price",
+        "id": 81,
+        "i": "p81"
+      },
+      {
+        "n": "Parcel Meal Box, 2CP Black",
+        "s": "2506 × 750 pcs",
+        "p": "Ask for price",
+        "id": 82,
+        "i": "p82"
+      },
+      {
+        "n": "Parcel Meal Box, 3CP Black",
+        "s": "2506 × 450 pcs",
+        "p": "Ask for price",
+        "id": 83,
+        "i": "p83"
+      },
+      {
+        "n": "Parcel Meal Box, 4CP Black",
+        "s": "2505 × 450 pcs",
+        "p": "Ask for price",
+        "id": 84,
+        "i": "p84"
+      },
+      {
+        "n": "Parcel Meal Box, 5CP Black",
+        "s": "2502 × 450 pcs",
+        "p": "Ask for price",
+        "id": 85,
+        "i": "p85"
+      },
+      {
+        "n": "Parcel Meal Box, 8CP Black",
+        "s": "2501 × 300 pcs",
+        "p": "Ask for price",
+        "id": 86,
+        "i": "p86"
+      },
+      {
+        "n": "Burger Box",
+        "s": "800 pcs",
+        "p": "Ask for price",
+        "id": 87,
+        "i": "p87"
+      },
+      {
+        "n": "Pizza Box",
+        "s": "9 / 10 / 12 inches",
+        "p": "Ask for price",
+        "id": 88,
+        "i": "p88"
+      },
+      {
+        "n": "Sandwich Box",
+        "s": "600 pcs",
+        "p": "Ask for price",
+        "id": 89,
+        "i": "p89"
+      },
+      {
+        "n": "Sandwich Box Chinese",
+        "s": "4000 pcs",
+        "p": "Ask for price",
+        "id": 90,
+        "i": "p90"
+      },
+      {
+        "n": "Sauce Bowl",
+        "s": "35 ml × 7000 pcs",
+        "p": "Ask for price",
+        "id": 91,
+        "i": "p91"
+      },
+      {
+        "n": "Fancy Plate No. 10",
+        "s": "150 pkts",
+        "p": "Ask for price",
+        "id": 92,
+        "i": "p92"
+      },
+      {
+        "n": "Fancy Plate No. 12",
+        "s": "100 pkts",
+        "p": "Ask for price",
+        "id": 93,
+        "i": "p93"
+      },
+      {
+        "n": "Butter Paper Roll",
+        "s": "500 gm",
+        "p": "Ask for price",
+        "id": 94,
+        "i": "p94"
+      },
+      {
+        "n": "Butter Paper Roll",
+        "s": "1 KG",
+        "p": "Ask for price",
+        "id": 95,
+        "i": "p95"
+      },
+      {
+        "n": "Foil 1 KG Alupak",
+        "s": "24 roll",
+        "p": "Ask for price",
+        "id": 96,
+        "i": "p96"
+      },
+      {
+        "n": "Foil Bhari",
+        "s": "24 roll",
+        "p": "Ask for price",
+        "id": 97,
+        "i": "p97"
+      },
+      {
+        "n": "Foil",
+        "s": "700 gm × 24 roll",
+        "p": "Ask for price",
+        "id": 98,
+        "i": "p98"
+      },
+      {
+        "n": "Foil Taj",
+        "s": "800 gm × 24 roll",
+        "p": "Ask for price",
+        "id": 99,
+        "i": "p99"
+      },
+      {
+        "n": "Plastic Wrap",
+        "s": "450 gm × 48 roll",
+        "p": "Ask for price",
+        "id": 100,
+        "i": "p100"
+      },
+      {
+        "n": "Plastic Wrap Best Fresh",
+        "s": "6 roll (800 + 800)",
+        "p": "Ask for price",
+        "id": 101,
+        "i": "p101"
+      },
+      {
+        "n": "Plastic Wrap Blue",
+        "s": "136 roll",
+        "p": "Ask for price",
+        "id": 102,
+        "i": "p102"
+      },
+      {
+        "n": "Garbage Bag",
+        "s": "45×55 × 100 roll · 60×80 × 50 roll",
+        "p": "Ask for price",
+        "id": 103,
+        "i": "p103"
+      },
+      {
+        "n": "Garbage Bag Big",
+        "s": "per KG",
+        "p": "Ask for price",
+        "id": 104,
+        "i": "p104"
+      }
+    ],
+    "id": "kitchen-food-packaging",
+    "icon": "kitchen"
+  },
+  {
+    "name": "Paper Products & Tissues",
+    "items": [
+      {
+        "n": "Box Tissue Silk Route",
+        "s": "100 pull × 64 box",
+        "p": "Ask for price",
+        "id": 105,
+        "i": "p105"
+      },
+      {
+        "n": "Box Tissue Biocare",
+        "s": "Feathers / Prestige / Premium · 100 pull × 64 box",
+        "p": "Ask for price",
+        "id": 106,
+        "i": "p106"
+      },
+      {
+        "n": "Box Tissue Bocare",
+        "s": "Feathers / Prestige / Premium · 200 pull × 48 box",
+        "p": "Ask for price",
+        "id": 107,
+        "i": "p107"
+      },
+      {
+        "n": "Napkin Pup N Up Feathers",
+        "s": "144 pkt",
+        "p": "Ask for price",
+        "id": 108,
+        "i": "p108"
+      },
+      {
+        "n": "Napkin Pup N Up Puff",
+        "s": "144 / 132 pkt",
+        "p": "Ask for price",
+        "id": 109,
+        "i": "p109"
+      },
+      {
+        "n": "Napkin Soft Feathers",
+        "s": "50 pkts",
+        "p": "Ask for price",
+        "id": 110,
+        "i": "p110"
+      },
+      {
+        "n": "Dinner Napkin",
+        "s": "50 pkts",
+        "p": "Ask for price",
+        "id": 111,
+        "i": "p111"
+      },
+      {
+        "n": "Packet Tissue Jempo",
+        "s": "60 pkt",
+        "p": "Ask for price",
+        "id": 112,
+        "i": "p112"
+      },
+      {
+        "n": "Hand Towel",
+        "s": "40 pkts",
+        "p": "Ask for price",
+        "id": 113,
+        "i": "p113"
+      },
+      {
+        "n": "Wet Tissue Velvet",
+        "s": "80 pcs",
+        "p": "Ask for price",
+        "id": 114,
+        "i": "p114"
+      },
+      {
+        "n": "Kitchen Towel American",
+        "s": "24 pkts",
+        "p": "Ask for price",
+        "id": 115,
+        "i": "p115"
+      },
+      {
+        "n": "Kitchen Towel Feathers",
+        "s": "48 pkts",
+        "p": "Ask for price",
+        "id": 116,
+        "i": "p116"
+      },
+      {
+        "n": "Toilet Paper Prestige",
+        "s": "Coreless · 10 pkts",
+        "p": "Ask for price",
+        "id": 117,
+        "i": "p117"
+      },
+      {
+        "n": "Toilet Paper Velvet",
+        "s": "140 gm × 6 pkts",
+        "p": "Ask for price",
+        "id": 118,
+        "i": "p118"
+      },
+      {
+        "n": "Toilet Paper Green Tea",
+        "s": "140 gm × 6 pkts",
+        "p": "Ask for price",
+        "id": 119,
+        "i": "p119"
+      },
+      {
+        "n": "Toilet Paper Feathers, 2 in 1",
+        "s": "140 gm · 30 pkts",
+        "p": "Ask for price",
+        "id": 120,
+        "i": "p120"
+      },
+      {
+        "n": "Toilet Paper Feathers, 4 in 1",
+        "s": "140 gm · 15 pkts",
+        "p": "Ask for price",
+        "id": 121,
+        "i": "p121"
+      },
+      {
+        "n": "Toilet Paper Feathers",
+        "s": "140 gm · 6 pkts",
+        "p": "Ask for price",
+        "id": 122,
+        "i": "p122"
+      },
+      {
+        "n": "Toilet Paper Feathers",
+        "s": "120 gm × 6 pkts",
+        "p": "Ask for price",
+        "id": 123,
+        "i": "p123"
+      },
+      {
+        "n": "Toilet Paper Feathers",
+        "s": "100 gm × 10 pkt",
+        "p": "Ask for price",
+        "id": 124,
+        "i": "p124"
+      },
+      {
+        "n": "Toilet Paper Feathers",
+        "s": "70 gm × 10 pkts",
+        "p": "Ask for price",
+        "id": 125,
+        "i": "p125"
+      },
+      {
+        "n": "Toilet Paper Feathers",
+        "s": "60 gm × 10 pkts",
+        "p": "Ask for price",
+        "id": 126,
+        "i": "p126"
+      },
+      {
+        "n": "Toilet Paper Feathers",
+        "s": "Pack of 10",
+        "p": "Ask for price",
+        "id": 127,
+        "i": "p127"
+      }
+    ],
+    "id": "paper-products-tissues",
+    "icon": "paper"
+  }
+]
