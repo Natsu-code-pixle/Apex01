@@ -5,7 +5,7 @@ A static website (no build step) for Apex Distributor Pvt. Ltd., Kathmandu.
 ## Structure
 - `index.html` — homepage
 - `catalog.html` — full searchable/filterable product catalog
-- `products.json` — all 127 products (name, spec, price, image, category)
+- `product_ask_for_price.json` — all 127 products (name, spec, price, image, category)
 - `images/` — product photos (`.webp`) cropped from the catalog PDF, plus `logo.png` and `favicon.png`
 - `style.css`, `app.js` — shared styling and catalog logic
 
